@@ -28,3 +28,13 @@ private = { ignore = true }
 crate = "cooperalianca-library"
 expression = "LicenseRef-cooperalianca-library-unlicensed"
 license-files = []
+
+[advisories]
+ignore = []
+
+[bans]
+multiple-versions = "warn"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
